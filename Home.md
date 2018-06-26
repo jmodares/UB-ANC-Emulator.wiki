@@ -2,17 +2,36 @@ Welcome to the University at Buffalo's Airborne Networking and Communications (U
 
 # Why UB-ANC?
 
-Miniaturization of hardware, sensing, and battery technologies have enabled cheap, practical design of drones for civilian and hobby applications. In parallel, several applications are being envisioned that bring together networks of drones to accomplish large tasks by coordinating with each other. Despite these advancements, and [FAA rules](https://www.faa.gov/uas/) governing their use, it is still very challenging to experiment with multiple networked drones. To address this problem, we developed an open software/hardware platform called the University at Buffalo's Airborne Networking and Communications (UB-ANC) Ecosystem. 
+Miniaturization of hardware, sensing, and battery technologies have enabled cheap, practical design of drones for civilian and hobby applications. In parallel, several applications are being envisioned that bring together networks of drones to accomplish large tasks by coordinating with each other. Despite these advancements, and [FAA rules](https://www.faa.gov/uas/) governing their use, it is still very challenging to experiment with multiple networked drones. To address this problem, we have developed an open software/hardware platform called the University at Buffalo's Airborne Networking and Communications (UB-ANC) Ecosystem. 
 
 # The UB-ANC Ecosystem
 In this wiki, we will focus on two of the main components of the UB-ANC Ecosystem: 
 
-* **UB-ANC Agent**: The [UB-ANC Agent](https://github.com/jmodares/UB-ANC-Agent) software specifies the drone's the mission behavior and can be directly executed on a [MAVLink](https://mavlink.io/en/) compatible drone.
+* **UB-ANC Agent**: The [UB-ANC Agent](https://github.com/jmodares/UB-ANC-Agent) software specifies the drone's the mission behavior and can be directly executed on a [compatible drone platforms](#compatible-drone-platforms).
 
 * **UB-ANC Emulator**: The [UB-ANC Emulator](https://github.com/jmodares/UB-ANC-Emulator) provides an environment to design, implement, and test various missions involving one or more drones in software, and greatly simplifies transition to experimentation. We have integrated the network simulator [ns-3](https://www.nsnam.org/) into the UB-ANC Emulator to enable high-fidelity network simulation.
 
 # Compatible drone platforms
-For example, we have deployed the UB-ANC Agent software on our own custom-built drone using a Pixhawk 2.1 flight contorller single-board computer (Raspberry Pi 2, Raspberry Pi 3, or ODROID XU4) connected to a Pixhawk or Pixhawk 2 flight controller
 
+The UB-ANC Agent software is designed to run on [MAVLink](https://mavlink.io/en/) compatible drones. We have successfully tested it on a variety of drones.
 
+**Custom-built drones:** We have deployed the UB-ANC Agent software on our own custom-built drones using various combinations of flight controllers (running [ArduCopter](http://ardupilot.org/copter/) firmware) and single-board computers (hosting the [UB-ANC Agent](https://github.com/jmodares/UB-ANC-Agent) software). For instance, we have had success using the following options:
 
+* **Single-board computers:** Raspberry Pi 3 and ODROID XU4
+* **Flight controllers:** Pixhawk and Pixhawk 2.1
+ 
+On our custom drones, the single-board computer is connected to the flight controller via USB.
+
+**Commercial off-the-shelf drones:** We have deployed the UB-ANC Agent software on the [Intel Aero Ready to Fly Drone](https://click.intel.com/intel-aero-ready-to-fly-drone.html).
+
+# Quick start guide
+The quickest way to get started is to follow these steps:
+
+1. Set up the [UB-ANC Emulator](https://github.com/jmodares/UB-ANC-Emulator) on your system. 
+2. Run the default follower mission in the emulator (following [these](https://github.com/jmodares/follower) instructions).
+3. Build and run the [UB-ANC Agent](https://github.com/jmodares/UB-ANC-Emulator) template mission in the emulator.
+
+# Documentation overview 
+To be completed...
+
+> All product and company names are trademarks or registered trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.
