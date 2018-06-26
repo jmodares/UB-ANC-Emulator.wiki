@@ -2,7 +2,7 @@ Welcome to the University at Buffalo's Airborne Networking and Communications (U
 
 # Why UB-ANC?
 
-Miniaturization of hardware, sensing, and battery technologies have enabled cheap, practical design of micro air vehicles (MAVs) for civilian and hobby applications. In parallel, several applications are being envisioned that bring together networks of MAVs to accomplish large tasks by coordinating with each other. Despite these advancements, and (FAA rules)[https://www.faa.gov/uas/] governing their use, it is still very challenging to experiment with multiple networked MAVs. To address this problem, we developed an open software/hardware platform called the University at Buffalo's Airborne Networking and Communications (UB-ANC) Ecosystem. 
+Miniaturization of hardware, sensing, and battery technologies have enabled cheap, practical design of micro air vehicles (MAVs) for civilian and hobby applications. In parallel, several applications are being envisioned that bring together networks of MAVs to accomplish large tasks by coordinating with each other. Despite these advancements, and [FAA rules](https://www.faa.gov/uas/) governing their use, it is still very challenging to experiment with multiple networked MAVs. To address this problem, we developed an open software/hardware platform called the University at Buffalo's Airborne Networking and Communications (UB-ANC) Ecosystem. 
 
 # The UB-ANC Ecosystem
 In this wiki, we will focus on two of the main components of the UB-ANC Ecosystem: 
