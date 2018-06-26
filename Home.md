@@ -15,14 +15,16 @@ In this wiki, we will focus on two of the main components of the UB-ANC Ecosyste
 
 The UB-ANC Agent software is designed to run on [MAVLink](https://mavlink.io/en/) compatible drones. We have successfully tested it on a variety of drones.
 
-**Custom-built drones:** We have deployed the UB-ANC Agent software on our own custom-built drones using various combinations of flight controllers (running [ArduCopter](http://ardupilot.org/copter/) firmware) and single-board computers (hosting the [UB-ANC Agent](https://github.com/jmodares/UB-ANC-Agent) software). For instance, we have had success using the following options:
+##Custom-built drones
+We have deployed the UB-ANC Agent software on our own custom-built drones using various combinations of flight controllers (running [ArduCopter](http://ardupilot.org/copter/) firmware) and single-board computers (hosting the [UB-ANC Agent](https://github.com/jmodares/UB-ANC-Agent) software). For instance, we have had success using the following options:
 
 * **Single-board computers:** Raspberry Pi 3 and ODROID XU4
 * **Flight controllers:** Pixhawk and Pixhawk 2.1
  
 On our custom drones, the single-board computer is connected to the flight controller via USB.
 
-**Commercial off-the-shelf drones:** We have deployed the UB-ANC Agent software on the [Intel Aero Ready to Fly Drone](https://click.intel.com/intel-aero-ready-to-fly-drone.html).
+##Commercial off-the-shelf drones
+We have deployed the UB-ANC Agent software on the [Intel Aero Ready to Fly Drone](https://click.intel.com/intel-aero-ready-to-fly-drone.html).
 
 # Quick start guide
 The quickest way to get started is to follow these steps:
@@ -32,6 +34,8 @@ The quickest way to get started is to follow these steps:
 3. Build and run the [UB-ANC Agent](https://github.com/jmodares/UB-ANC-Emulator) template mission in the emulator.
 
 # Documentation overview 
+In the coming months we will provide tutorials covering the UB-ANC Agent software, designing missions involving multiple networked drones (quadrotors and fixed-wing), and deploying the software on different drone platforms.
+ 
 To be completed...
 
 > All product and company names are trademarks or registered trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.
