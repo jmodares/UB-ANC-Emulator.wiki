@@ -5,7 +5,7 @@ Miniaturization of hardware, sensing, and battery technologies has enabled cheap
 
 
 # The UB-ANC Ecosystem
-In this wiki, we will focus on two of the main components of the UB-ANC Ecosystem: the UB-ANC Agent and the UB-ANC Emulator.
+In this wiki, we will focus on two of the main components of the UB-ANC Ecosystem: the **UB-ANC Agent** and the **UB-ANC Emulator**.
 
 ## UB-ANC Agent
 The [UB-ANC Agent](https://github.com/jmodares/UB-ANC-Agent) software specifies the drone's behavior and can be directly executed on [compatible drone platforms](#compatible-drone-platforms).
