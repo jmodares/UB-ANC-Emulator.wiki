@@ -13,3 +13,5 @@ We recommend that you set up the VM with the following minimum requirements:
 
 If you use lower settings, performance may be significantly degraded.
 
+> All product and company names are trademarks or registered trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.
+
