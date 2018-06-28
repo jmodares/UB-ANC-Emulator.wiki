@@ -1,7 +1,7 @@
 Welcome to the University at Buffalo's Airborne Networking and Communications (UB-ANC) Ecosystem wiki! UB-ANC is an open software/hardware platform that aims to facilitate simulation-based and experimental drone networking research. The goal of this wiki is to introduce you to the UB-ANC Ecosystem and provide tutorials so that you can use it for your own research on drone networking and multi-agent control. 
 
 # Why UB-ANC?
-Miniaturization of hardware, sensing, and battery technologies has enabled cheap, practical design of drones for civilian and hobby applications. In parallel, several applications are being envisioned that bring together networks of drones to accomplish large tasks by coordinating with each other. Despite these advancements, and [FAA rules](https://www.faa.gov/uas/) governing their use, it is still very challenging to experiment with multiple networked drones. To address this problem, we have developed an open software/hardware platform called the University at Buffalo's Airborne Networking and Communications (UB-ANC) Ecosystem. 
+Miniaturization of hardware, sensing, and battery technologies has enabled cheap, practical design of drones for civilian and hobby applications. In parallel, several applications are being envisioned that bring together networks of drones to accomplish large tasks by coordinating with each other. Despite these advancements, and [FAA rules](https://www.faa.gov/uas/) governing their use, it is still very challenging to experiment with multiple networked drones. To address this problem, we have developed an open software/hardware platform called the University at Buffalo's Airborne Networking and Communications (UB-ANC) Ecosystem.
 
 **We believe that this platform can bring together robotics, multi-agent control, and networking researchers to make breakthroughs in *network-resilient* command and control, path planning, and task allocation.**
 
@@ -17,18 +17,18 @@ The [UB-ANC Emulator](https://github.com/jmodares/UB-ANC-Emulator) provides an e
 
 
 # Compatible drone platforms
-The UB-ANC Agent software is designed to run on [MAVLink](https://mavlink.io/en/) compatible drones. We have successfully tested it on a variety of drones.
+The UB-ANC Agent software is designed to run on [MAVLink](https://mavlink.io/en/) compatible drones. We have successfully tested it on a variety of drones as summarized below.
 
 ## Custom-built drones
 We have deployed the UB-ANC Agent software on our own custom-built drones using various combinations of flight controllers (running [ArduCopter](http://ardupilot.org/copter/) firmware) and single-board computers (hosting the [UB-ANC Agent](https://github.com/jmodares/UB-ANC-Agent) software). For instance, we have had success using the following options:
 
-* **Single-board computers:** Raspberry Pi 3 and ODROID XU4
-* **Flight controllers:** Pixhawk and Pixhawk 2.1
+* **Single-board computers:** Raspberry Pi 2, Raspberry Pi 3 and ODROID XU4
+* **Flight controllers:** APM 2.6, Pixhawk, and Pixhawk 2.1
  
 On our custom drones, the single-board computer is connected to the flight controller via USB.
 
 ## Commercial off-the-shelf drones
-We have deployed the UB-ANC Agent software on the [Intel Aero Ready to Fly Drone](https://click.intel.com/intel-aero-ready-to-fly-drone.html).
+We have deployed the UB-ANC Agent software on the [Intel Aero Ready to Fly Drone](https://click.intel.com/intel-aero-ready-to-fly-drone.html) running Ubuntu 16.04 LTS.
 
 
 # Quick start guide
