@@ -1,6 +1,6 @@
-We have found it convenient to run the UB-ANC Emulator on a virtual machine (VM). We recommend using a free version of [VMWare Workstation Player 14](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) (on Windows) or [Virtual Box](https://www.virtualbox.org/) (on Windows or Mac).
+We have found it convenient to run the UB-ANC Emulator on a virtual machine (VM). We recommend using a free version of [VMWare Workstation Player 14](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) (on Windows) or [Virtual Box](https://www.virtualbox.org/) (on Windows or Mac). In our experience, VMWare works much better than Virtual Box.
 
-The UB-ANC Emulator is targeted to Linux (Debian) platforms. We recommend -- and have thoroughly tested -- [Ubuntu 16.04 LTS](http://releases.ubuntu.com/16.04/).
+The UB-ANC Emulator is targeted to 64-bit Linux (Debian) platforms. We recommend -- and have thoroughly tested -- [64-bit Ubuntu 16.04 LTS](http://releases.ubuntu.com/16.04/).
 
 # Minimum VM requirements
 We recommend that you set up the VM with the following minimum requirements:
