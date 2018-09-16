@@ -28,7 +28,7 @@ We have deployed the UB-ANC Agent software on our own custom-built drones using 
 On our custom drones, the single-board computer is connected to the flight controller via USB.
 
 ## Commercial off-the-shelf drones
-We have deployed the UB-ANC Agent software on the [Intel Aero Ready to Fly Drone](https://click.intel.com/intel-aero-ready-to-fly-drone.html) running Ubuntu 16.04 LTS.
+We have deployed the UB-ANC Agent software on the [Intel Aero Ready to Fly Drone](https://click.intel.com/intel-aero-ready-to-fly-drone.html) running 64-bit Ubuntu 16.04 LTS.
 
 
 # Quick start guide
