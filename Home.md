@@ -37,7 +37,7 @@ The quickest way to get started is to follow these steps:
 0. If you do not already have Linux on your machine, we recommend following [these](https://github.com/jmodares/UB-ANC-Emulator/wiki/Virtual-Machine-Setup) instructions to set up an Ubuntu virtual machine.
 1. Set up the [UB-ANC Emulator](https://github.com/jmodares/UB-ANC-Emulator) on your system. 
 2. Run the default follower mission in the emulator (following [these](https://github.com/jmodares/follower) instructions).
-3. Build and run the [UB-ANC Agent](https://github.com/jmodares/UB-ANC-Emulator) template mission in the emulator.
+3. Build and run the [UB-ANC Agent](https://github.com/jmodares/UB-ANC-Agent) template mission in the emulator.
 
 
 # Documentation overview 
