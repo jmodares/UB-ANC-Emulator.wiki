@@ -1,13 +1,21 @@
 ## UB-ANC Agent API Information
 
+This wiki page should help you get started writing your own missions using the [UB-ANC Agent](https://github.com/jmodares/UB-ANC-Agent/) software template code. It provides links to several resources that the UB-ANC Agent code leverages, as well as simple examples of how to do various basic tasks, such as arm a drone, takeoff, go to a GPS location, land, etc.
+
+The UB-ANC Agent uses the Vehicle class from QGroundControl to control any MAVLink enabled drone. The UB-ANC Agent is designed to operate drones in Guided mode and relies heavily on Qt's QGeoCoordinate class for defining and manipulating geographical positions on the surface of the earth. Below, we provide links to resources on each of these components.
+
+[Vehicle](https://github.com/mavlink/qgroundcontrol/blob/Stable_V3.2/src/Vehicle/Vehicle.h)
+
 [MAVLink Common Message Set](https://mavlink.io/en/messages/common.html)
 
 [Copter commands in Guided Mode](http://ardupilot.org/dev/docs/copter-commands-in-guided-mode.html)
 
 [QGeoCoordinate](http://doc.qt.io/archives/qt-5.7/qgeocoordinate.html#QGeoCoordinate)
 
-[Vehicle](https://github.com/mavlink/qgroundcontrol/blob/Stable_V3.2/src/Vehicle/Vehicle.h)
 
+## Basic Operations
+
+Here, we provide several examples of how to control the drone and read basic status information from it.
 
 * ###### Get the current position of the drone (QGeoCoordinate):
 ```C++
@@ -35,7 +43,8 @@
 
 * ###### Check if in guided mode:
 ```C++
-        m_mav->guidedMode();
+        bool inGuidedMode;
+        inGuidedMode = m_mav->guidedMode();
 ```
 
 * ###### Takeoff to TAKEOFF_ALT:
@@ -82,7 +91,7 @@
         m_mav->guidedModeGotoLocation(dest);
 ```
 
-* ###### Figure out distance to another coordinate:
+* ###### Figure out distance and azimuth to another coordinate from current coordinate:
 ```C++
         QGeoCoordinate dest; // need to assign some dest
         qreal dist;
@@ -93,5 +102,12 @@
 
 * ###### Set to land mode:
 ```C++
-        m_mav->guidedModeLand()
+        m_mav->guidedModeLand();
+```
+* ###### Send data over the network:
+```C++
+        quint8 desID; // need to assign a destination ID
+                      // broadcast if desID = BROADCAST_ID
+        QByteArray data; // need to assign some data
+        m_net->sendData(desID, data);
 ```
