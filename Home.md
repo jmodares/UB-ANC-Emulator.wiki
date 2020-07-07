@@ -1,6 +1,6 @@
 Welcome to the University at Buffalo's Airborne Networking and Communications (UB-ANC) Ecosystem wiki! UB-ANC is an open software/hardware platform that aims to facilitate simulation-based and experimental drone networking research. The goal of this wiki is to introduce you to the UB-ANC Ecosystem and provide tutorials so that you can use it for your own research on drone networking and multi-agent control.
 
-**Click [here](#quick-start-guide) to skip to the quick start guide, or keep reading for more information.** 
+**Click [here](#quick-start-guide) to skip to the _quick start guide_, or keep reading for more information.** 
 
 # Why UB-ANC?
 Miniaturization of hardware, sensing, and battery technologies has enabled cheap, practical design of drones for civilian and hobby applications. In parallel, several applications are being envisioned that bring together networks of drones to accomplish large tasks by coordinating with each other. Despite these advancements, and [FAA rules](https://www.faa.gov/uas/) governing their use, it is still very challenging to experiment with multiple networked drones. To address this problem, we have developed an open software/hardware platform called the University at Buffalo's Airborne Networking and Communications (UB-ANC) Ecosystem.
