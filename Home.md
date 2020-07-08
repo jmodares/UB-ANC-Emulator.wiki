@@ -2,6 +2,11 @@ Welcome to the University at Buffalo's Airborne Networking and Communications (U
 
 **Click [here](#quick-start-guide) to skip to the _quick start guide_, or keep reading for more information.** 
 
+**Click [here](https://journals.sagepub.com/doi/10.1177/1756829319837668) to read our paper in the 
+International Journal of Micro Air Vehicles about the UB-ANC Emulator. If you use the UB-ANC Emulator in your research, please cite it as follows:**
+
+J. Modares, N. Mastronarde, and K. Dantu, "Simulating unmanned aerial vehicle swarms with the UB-ANC Emulator," International Journal of Micro Air Vehicles, vol. 11, April 2019.
+
 # Why UB-ANC?
 Miniaturization of hardware, sensing, and battery technologies has enabled cheap, practical design of drones for civilian and hobby applications. In parallel, several applications are being envisioned that bring together networks of drones to accomplish large tasks by coordinating with each other. Despite these advancements, and [FAA rules](https://www.faa.gov/uas/) governing their use, it is still very challenging to experiment with multiple networked drones. To address this problem, we have developed an open software/hardware platform called the University at Buffalo's Airborne Networking and Communications (UB-ANC) Ecosystem.
 
